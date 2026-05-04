@@ -1,3 +1,5 @@
+package primeiraQuestao;
+
 public class Estoque {
     private String nomeProduto;
     private double precoProduto;

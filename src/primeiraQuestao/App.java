@@ -1,12 +1,16 @@
+package primeiraQuestao;
 
 import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
+        //O sistema funciona da seguinte forma: é necessário criar o produto, e adiciona-lo a array, 
+        // o sistema se adapta a medida que vai sendo adicionando estoques novos
         Estoque banana = new Estoque("Banana", 30.00, 15, "KG");
+        Estoque maca = new Estoque("Maca", 30.00, 12, "KG");
         Estoque celular = new Estoque("celular", 1900.00, 18, "UN");
         Estoque microondas = new Estoque("Micro-ondas", 350.00, 10, "UN");
-        Estoque[] estoques = {banana, celular, microondas};
+        Estoque[] estoques = {banana, celular, microondas, maca};
         Scanner scan = new Scanner(System.in);
         int escolha=0;
         int max = 0;
